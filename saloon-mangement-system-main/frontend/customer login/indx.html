@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Login</title>
+    <style>
+        /* --- CSS STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2c7d2;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: #5a2d2d;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px 60px;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            color: #d81b60;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5a2d2d;
+            margin: 0 10px;
+        }
+
+        .main-container {
+            display: flex;
+            flex: 1;
+            align-items: center;
+            justify-content: center;
+            padding: 0 50px;
+            gap: 40px;
+        }
+
+        .left-side {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .barbie-image-container {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .barbie-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .right-side {
+            flex: 1;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .login-card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 420px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .description {
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 25px;
+            color: #7a5a5a;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #f2c7d2;
+            border-radius: 10px;
+            background-color: #fffafa;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus {
+            border-color: #5a2d2d;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            background-color: #5a2d2d;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #452222;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 850px) {
+            .main-container {
+                flex-direction: column;
+                padding: 20px;
+            }
+            .left-side, .right-side {
+                justify-content: center;
+            }
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Glam Hub</div>
+        <nav>
+            <a href="../main page/home.html">Home</a> | <a href="../contact us/contact.html">Contact Us</a> | <a href="../about us .html">About</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <div class="left-side">
+            <div class="barbie-image-container">
+                <img src="../../assets/barbie.png">
+            </div>
+        </div>
+
+        <div class="right-side">
+            <div class="login-card">
+                <h1>Customer Login</h1>
+                <p class="description">Welcome to Glam Hub! Please enter your details below to access your account.</p>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="userName">Enter your name</label>
+                        <input type="text" id="userName" placeholder="Jane Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="userPhone">Enter your phone number</label>
+                        <input type="tel" id="userPhone" placeholder="+1 123 456 7890" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="userEmail">Enter your email</label>
+                        <input type="email" id="userEmail" placeholder="jane@example.com" required>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="submit" class="btn" id="loginBtn">LOGIN</button>
+                        <button type="button" class="btn" id="signupBtn">SIGN UP</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024 Glam Hub. All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.getElementById('userName').value;
+            alert('Welcome back, ' + name + '! Logging you into Glam Hub...');
+        });
+
+        document.getElementById('signupBtn').addEventListener('click', function() {
+            alert('Redirecting to Sign Up Page...');
+        });
+    </script>
+</body>
+</html>

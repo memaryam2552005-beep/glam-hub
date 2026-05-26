@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Saloon Listing</title>
+<link rel="stylesheet" href="listing.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo-icon">G</div>
+<h1>GLAM HUB</h1>
+</header>
+
+<div class="search">
+<input type="text" id="search" placeholder="Search by city...">
+</div>
+
+<div class="container">
+
+<!-- LAHORE -->
+<div class="card" data-city="lahore">
+  <div class="card-content">
+    <h3>Glam Studio</h3>
+    <p><b>City:</b> Lahore</p>
+    <p><b>Services:</b> Makeup, Haircut, Facial</p>
+    <p><b>Rating:</b> ⭐⭐⭐⭐</p>
+    <button onclick="book()">Book Now</button>
+  </div>
+
+  <div class="card-img">
+    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+  </div>
+</div>
+
+<!-- KARACHI -->
+<div class="card" data-city="karachi">
+  <div class="card-content">
+    <h3>Beauty Hub</h3>
+    <p><b>City:</b> Karachi</p>
+    <p><b>Services:</b> Nails, Waxing, Massage</p>
+    <p><b>Rating:</b> ⭐⭐⭐</p>
+    <button onclick="book()">Book Now</button>
+  </div>
+
+  <div class="card-img">
+    <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4">
+  </div>
+</div>
+
+<!-- ISLAMABAD -->
+<div class="card" data-city="islamabad">
+  <div class="card-content">
+    <h3>Style Point</h3>
+    <p><b>City:</b> Islamabad</p>
+    <p><b>Services:</b> Hair Color, Facial</p>
+    <p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+    <button onclick="book()">Book Now</button>
+  </div>
+
+  <div class="card-img">
+    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1">
+  </div>
+</div>
+
+<!-- MULTAN -->
+<div class="card" data-city="multan">
+  <div class="card-content">
+    <h3>Pink Salon</h3>
+    <p><b>City:</b> Multan</p>
+    <p><b>Services:</b> Skin, Makeup</p>
+    <p><b>Rating:</b> ⭐⭐⭐⭐</p>
+    <button onclick="book()">Book Now</button>
+  </div>
+
+  <div class="card-img">
+    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f">
+  </div>
+</div>
+
+</div>
+<script src="listing.js"></script>
+</body>
+</html>

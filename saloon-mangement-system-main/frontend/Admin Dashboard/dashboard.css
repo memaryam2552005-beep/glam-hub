@@ -1,0 +1,124 @@
+/* Body gradient */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #b97891; /* Lavender Pink */
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #FFF1F3; /* Off White / Pale Pink */
+    color:#8a4b63; /* Deep Purple text */
+    position: fixed;
+    padding-top: 20px;
+    box-shadow: 2px 0px 10px  rgba(92, 63, 63, 0.694);
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    color: #8a4b63; /* Deep Purple */
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background-color:#ffe8ec ; /* Lavender Pink highlight */
+}
+
+/* Main content */
+.main-content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* Sections */
+.main-content section {
+    margin-bottom: 50px;
+    background-color: #FFF1F3; /* Pale Pink / container */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 3px 10px  rgba(0,0,0,0.1);
+}
+
+.main-content h1 {
+    color: #8a4b63; /* Deep Purple text */
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1 1 200px;
+    background-color:#ffe8ec; /* Lavender Pink */
+    color: #8a4b63; /* Deep Purple */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 2px 6px  rgba(0,0,0,0.1);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #FFF1F3; /* Pale Pink */
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+    color: #8a4b63; /* Deep Purple */
+}
+
+/* Table rows background */
+tbody tr {
+    background-color: #E6D6F0; /* Soft Lavender */
+}
+
+tbody tr:nth-child(even) {
+    background-color: #DCC6E8; /* Slightly darker Soft Lavender stripe */
+}
+
+/* Buttons */
+button {
+    background-color: #8a4b63; /* Deep Purple */
+    color: #FFF1F3; /* Off White text */
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #8a4b63; /* Lighter Purple on hover */
+}

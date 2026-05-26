@@ -1,0 +1,242 @@
+<style>
+
+/* ===== BODY ===== */
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+
+    background:#b97891;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    }
+
+/* ===== MAIN CONTAINER ===== */
+.main-container{
+
+    width:90%;
+    max-width:1300px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:40px;
+}
+
+/* ===== LEFT SIDE ===== */
+.left-side{
+    flex:1;
+
+    height:700px;
+
+    background:#f9eef1;
+
+    border-radius:50px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Decorative Shapes */
+.left-side::before{
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:#f5d8e1;
+
+    border-radius:50%;
+
+    top:-120px;
+    left:-120px;
+}
+
+.left-side::after{
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    background:#f7dfe6;
+
+    border-radius:50%;
+
+    bottom:-120px;
+    right:-120px;
+}
+
+/* ===== GIRLS SECTION ===== */
+.girls{
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+}
+
+.girls img{
+    width:100%;
+    max-width:520px;
+}
+
+/* ===== RIGHT SIDE ===== */
+.right-side{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-card{
+
+    width:100%;
+    max-width:500px;
+
+    background:#ffe8ec;
+
+    border-radius:35px;
+
+    padding:50px 40px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== HEADING ===== */
+.login-card h1{
+
+    text-align:center;
+
+    color:#5a2d2d;
+
+    font-size:48px;
+
+    margin-bottom:40px;
+}
+
+/* ===== LABELS ===== */
+label{
+    display:block;
+
+    margin-bottom:10px;
+    margin-top:15px;
+
+    color:#5a2d2d;
+
+    font-size:18px;
+
+    font-weight:bold;
+}
+
+/* ===== INPUT ===== */
+.input-box{
+
+    width:100%;
+
+    padding:16px;
+
+    border:2px solid #f0c9d2;
+
+    border-radius:15px;
+
+    background:white;
+
+    outline:none;
+
+    font-size:16px;
+
+    box-sizing:border-box;
+}
+
+/* ===== BUTTONS ===== */
+.login-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-top:30px;
+
+    background:#5a2d2d;
+
+    color:white;
+
+    border:none;
+
+    border-radius:18px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#472020;
+}
+
+.signup-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-top:15px;
+
+    background:transparent;
+
+    color:#5a2d2d;
+    border:2px solid #5a2d2d;
+
+    border-radius:18px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.signup-btn:hover{
+    background:#f8dbe2;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1000px){
+
+.main-container{
+    flex-direction:column;
+}
+
+.left-side{
+    width:100%;
+    height:auto;
+    padding:40px 20px;
+}
+
+.girls img{
+    max-width:350px;
+}
+
+.login-card{
+    margin-top:20px;
+}
+}
+
+</style>

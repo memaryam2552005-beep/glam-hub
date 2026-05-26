@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Saloon Admin</h2>
+        <ul>
+            <li><a href="#dashboard" class="active">Dashboard</a></li>
+            <li><a href="#services">Manage Services</a></li>
+            <li><a href="#bookings">Manage Bookings</a></li>
+            <li><a href="#customers">Manage Customers</a></li>
+            <li><a href="#staff">Manage Staff</a></li>
+            <li><a href="#notifications">Notifications</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <!-- Dashboard Overview -->
+        <section id="dashboard">
+            <h1>Dashboard Overview</h1>
+            <div class="cards">
+                <div class="card">
+                    <h3>Total Bookings</h3>
+                    <p>120</p>
+                </div>
+                <div class="card">
+                    <h3>Total Customers</h3>
+                    <p>85</p>
+                </div>
+                <div class="card">
+                    <h3>Total Services</h3>
+                    <p>10</p>
+                </div>
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <p>$4500</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Manage Services -->
+        <section id="services">
+            <h1>Manage Services</h1>
+            <p>Add, Edit, or Delete Salon Services</p>
+        </section>
+
+        <!-- Manage Bookings -->
+        <section id="bookings">
+            <h1>Manage Bookings</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Customer</th>
+                        <th>Service</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Jane Doe</td>
+                        <td>Makeup</td>
+                        <td>2026-04-08</td>
+                        <td>
+                            <button class="approve">Approve</button>
+                            <button class="manage">Manage</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>John Smith</td>
+                        <td>Hair Styling</td>
+                        <td>2026-04-09</td>
+                        <td>
+                            <button class="approve">Approve</button>
+                            <button class="manage">Manage</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Manage Customers -->
+        <section id="customers">
+            <h1>Manage Customers</h1>
+            <p>View customer details and booking history.</p>
+        </section>
+
+        <!-- Staff Management -->
+        <section id="staff">
+            <h1>Manage Staff</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Shift</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mary Jane</td>
+                        <td>Stylist</td>
+                        <td>10:00-18:00</td>
+                        <td>
+                            <button class="edit">Edit</button>
+                            <button class="remove">Remove</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Notifications / Quick Actions -->
+        <section id="notifications">
+            <h1>Notifications</h1>
+            <p>View new booking alerts, pending approvals, or send reminders.</p>
+        </section>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

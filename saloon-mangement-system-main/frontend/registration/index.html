@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salon Registration</title>
+
+<style>
+
+/* ===== BODY ===== */
+body{
+    margin:0;
+    padding:0;
+
+    font-family:Arial, sans-serif;
+
+    background:#f2c7d2;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.main-container{
+
+    width:90%;
+    max-width:950px;
+
+    display:flex;
+    gap:25px;
+
+    align-items:center;
+    justify-content:center;
+}
+
+/* ===== LEFT SIDE ===== */
+.left-side{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+}
+
+/* ===== REGISTRATION CARD ===== */
+.registration-card{
+
+    width:100%;
+    max-width:400px;
+
+    background:#fff8fa;
+
+    border-radius:28px;
+
+    padding:28px;
+
+    box-sizing:border-box;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* ===== HEADING ===== */
+.registration-card h1{
+
+    text-align:center;
+
+    color:#5a2d2d;
+
+    font-size:34px;
+
+    margin-top:0;
+    margin-bottom:8px;
+}
+
+/* ===== SUB HEADING ===== */
+.registration-card p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:22px;
+
+    font-size:17px;
+}
+
+/* ===== LABEL ===== */
+label{
+
+    display:block;
+
+    margin-top:12px;
+    margin-bottom:6px;
+
+    color:#5a2d2d;
+
+    font-size:15px;
+
+    font-weight:bold;
+}
+
+/* ===== INPUT ===== */
+.input-box{
+
+    width:100%;
+
+    padding:12px;
+
+    border:2px solid #f3c7d3;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:14px;
+
+    box-sizing:border-box;
+}
+
+/* ===== BUTTON AREA ===== */
+.button-area{
+
+    display:flex;
+    justify-content:center;
+
+    margin-top:24px;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.submit-btn{
+
+    width:220px;   /* button ki length kam */
+
+    padding:13px;
+
+    background:#5a2d2d;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+    background:#472020;
+}
+
+/* ===== RIGHT SIDE ===== */
+.right-side{
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+}
+
+/* ===== IMAGE BOX ===== */
+.image-box{
+
+    width:100%;
+    max-width:400px;
+
+    height:470px;
+
+    background:#f8d7e0;
+
+    border-radius:28px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* Decorative circles */
+.image-box::before{
+    content:"";
+
+    position:absolute;
+
+    width:280px;
+    height:280px;
+
+    background:#efb8c8;
+
+    border-radius:50%;
+
+    top:-80px;
+    right:-70px;
+}
+
+.image-box::after{
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    background:#f6d8e2;
+
+    border-radius:50%;
+
+    bottom:-70px;
+    left:-60px;
+}
+
+/* ===== IMAGE ===== */
+.image-box img{
+
+    width:100%;
+    max-width:400px;
+    height:470px;
+    position:relative;
+
+    z-index:2;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+
+.main-container{
+    flex-direction:column;
+}
+
+.registration-card,
+.image-box{
+
+    max-width:100%;
+}
+
+.image-box{
+    height:350px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- LEFT SIDE -->
+    <div class="left-side">
+
+        <div class="registration-card">
+
+            <h1>Saloon Registration</h1>
+
+            <p>Further Information</p>
+
+            <label>Saloon Name</label>
+            <input type="text" class="input-box" id="salonname" placeholder="Enter salon name">
+
+            <label>Owners Name</label>
+            <input type="text" class="input-box" id="ownername" placeholder="Enter owners name">
+
+            <label>Enter your email</label>
+            <input type="email" class="input-box" id="email" placeholder="Enter your email">
+
+            <label>Enter your city</label>
+            <input type="text" class="input-box" id="city" placeholder="Enter your city">
+
+            <!-- BUTTON FIXED -->
+            <div class="button-area">
+
+                <button class="submit-btn" onclick="submitForm()">
+                    Submit
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-side">
+
+        <div class="image-box">
+
+            <img src="../../assets/modern-hair-salon.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function submitForm(){
+
+    let salon = document.getElementById("salonname").value;
+    let owner = document.getElementById("ownername").value;
+    let email = document.getElementById("email").value;
+    let city = document.getElementById("city").value;
+
+    if(salon === "" || owner === "" || email === "" || city === ""){
+
+        alert("Please fill all fields!");
+
+    }
+    else{
+
+        alert("Salon Registration Successful ✅");
+
+    }
+}
+
+</script>
+
+</body>
+</html>
